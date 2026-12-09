@@ -12,3 +12,4 @@ For any data that cannot be committed, document:
 
 Do not commit private, restricted, or confidential data.
 
+# The third dataset with the API activity availability dataset is not able to be committed here, but the instructions for how to access it are in the final report
